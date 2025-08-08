@@ -1,0 +1,22 @@
+Date: 7-8-20225
+
+Project: 
+
+Supply Chain Analytics System using FastAPI, Streamlit, Mongodb
+Backend: FastAPI
+Frontend: Streamlit
+Databse: MongoDB
+
+To run a fast api file of structure
+SupplyChainAnalytics/
+│
+├── app/
+│   ├── database.py
+    |--- schemas.py
+│   ├── main.py
+│   └── routers/
+│       ├── 
+│       └── data_routes.py
+
+run: uvicorn app.main:app --reload
+87\]78\
